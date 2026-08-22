@@ -1,0 +1,7 @@
+/Cache/*
+!/Cache/.gitkeep
+/ansible/inventory.yml
+/.venv/
+/__pycache__/
+*.pyc
+
